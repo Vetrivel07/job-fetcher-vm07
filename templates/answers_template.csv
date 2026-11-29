@@ -1,0 +1,121 @@
+Section,Question (as forms usually ask it),Your answer,Notes / allowed options
+1. Personal,First name,TODO,
+1. Personal,Middle name,TODO,NONE if none
+1. Personal,Last name,TODO,
+1. Personal,Preferred name,TODO,
+1. Personal,Pronouns (optional),TODO,or Prefer not to say
+1. Personal,Other names used,TODO,NONE if not applicable
+1. Personal,Email,TODO,The address used on every application
+1. Personal,Phone,TODO,
+1. Personal,Phone type,Mobile,
+1. Personal,Street address,TODO,Many Workday forms require it
+1. Personal,Apt / unit,TODO,NONE if none
+1. Personal,City,TODO,
+1. Personal,State,TODO,
+1. Personal,ZIP code,TODO,"Type with a leading apostrophe to keep zeros, e.g. '02134"
+1. Personal,Country of residence,United States,
+1. Personal,Country of citizenship,TODO,Some forms ask for export-control screening
+1. Personal,Languages spoken (and level),TODO,
+2. Links,LinkedIn URL,TODO,Many forms require it
+2. Links,GitHub URL,TODO,
+2. Links,Portfolio / personal website,TODO,NONE if none
+2. Links,"Other profile (Kaggle, Medium, Scholar)",TODO,NONE if none
+3. Work authorization,Are you legally authorized to work in the United States?,TODO,Yes / No
+3. Work authorization,Will you now or in the future require sponsorship for employment visa status (e.g. H-1B)?,TODO,Yes / No. Always answered truthfully
+3. Work authorization,Current visa / work status,TODO,"e.g. US citizen, Green card, F-1 OPT, H-1B"
+3. Work authorization,OPT type,TODO,Post-completion / STEM extension / N/A
+3. Work authorization,EAD card start date,TODO,MM/DD/YYYY or N/A
+3. Work authorization,EAD card end date,TODO,MM/DD/YYYY or N/A
+3. Work authorization,Eligible for 24-month STEM OPT extension?,TODO,Yes / No / N/A
+3. Work authorization,Requires employer to be enrolled in E-Verify (for STEM OPT)?,TODO,Yes / No / N/A
+3. Work authorization,Are you a US citizen or lawful permanent resident?,TODO,Yes / No
+3. Work authorization,Are you a protected individual under 8 U.S.C. 1324b(a)(3)?,TODO,"Citizens, nationals, LPRs, refugees, asylees = Yes; F-1 / H-1B = No"
+3. Work authorization,Have you ever held H-1B status or been selected in the H-1B lottery?,TODO,Yes / No
+3. Work authorization,Do you hold an active US security clearance?,TODO,Yes / No
+3. Work authorization,Are you a 'US person' under ITAR/EAR export rules?,TODO,Yes / No
+3. Work authorization,Can you provide proof of work eligibility within 3 days of hire (I-9)?,TODO,Yes / No
+4. Availability,Earliest start date,TODO,e.g. 2 weeks after offer
+4. Availability,Notice period at current job,TODO,e.g. 2 weeks
+4. Availability,Are you currently employed?,TODO,
+4. Availability,Employment type wanted,Full-time,
+4. Availability,Open to contract / contract-to-hire?,TODO,Yes / No (W-2 only?)
+4. Availability,Willing to relocate?,TODO,
+4. Availability,Preferred locations (in order),TODO,"e.g. NYC, Remote US, Boston"
+4. Availability,Work mode preference,TODO,Hybrid / onsite / remote
+4. Availability,Able to work onsite N days a week?,TODO,
+4. Availability,Willing to travel? (%),TODO,e.g. Up to 25%
+4. Availability,Willing to be on-call / work occasional weekends?,TODO,
+4. Availability,Interview availability (days / times),TODO,
+5. Compensation,Desired salary (number field),TODO,Floor only; the agent researches market pay per job and never goes below this
+5. Compensation,Desired salary (text field),TODO,e.g. negotiable based on total compensation
+5. Compensation,Desired hourly rate (contract roles only),TODO,
+5. Compensation,Current salary,Prefer not to disclose,Several US states and cities ban salary-history questions
+5. Compensation,Is the posted salary range acceptable?,TODO,e.g. Yes if it overlaps $X+
+6. Experience,Total years of professional experience,TODO,Must match your resume
+6. Experience,Years of experience: Python,TODO,Count only real professional use; must match your resume
+6. Experience,Years of experience: SQL,TODO,
+6. Experience,Years of experience: Spark / PySpark,TODO,
+6. Experience,Years of experience: AWS,TODO,
+6. Experience,Years of experience: Azure,TODO,
+6. Experience,Years of experience: GCP,TODO,
+6. Experience,Years of experience: Snowflake,TODO,
+6. Experience,Years of experience: Databricks,TODO,
+6. Experience,Years of experience: Airflow,TODO,
+6. Experience,Years of experience: dbt,TODO,
+6. Experience,Years of experience: Kafka / streaming,TODO,
+6. Experience,Years of experience: Java,TODO,
+6. Experience,Years of experience: Machine learning,TODO,
+6. Experience,Years of experience: LLM / GenAI,TODO,
+6. Experience,Years of experience: Docker / Kubernetes,TODO,
+6. Experience,Years of experience: Tableau / Power BI,TODO,
+6. Experience,Years in your main industry,TODO,
+6. Experience,Have you managed people? (how many),TODO,Direct reports only
+6. Experience,Have you led projects or mentored engineers?,TODO,
+7. Education,Highest degree,TODO,
+7. Education,Master's: school,TODO,
+7. Education,Master's: major,TODO,
+7. Education,Master's: graduation date,TODO,MM/YYYY
+7. Education,Master's: GPA,TODO,or Prefer not to say
+7. Education,Bachelor's: school,TODO,
+7. Education,Bachelor's: degree and major,TODO,
+7. Education,Bachelor's: graduation date,TODO,MM/YYYY
+7. Education,Bachelor's: GPA / percentage,TODO,
+7. Education,"Certifications (name, issuer, year)",TODO,NONE if none
+7. Education,"Professional licenses (e.g. FINRA SIE, Series 7)",TODO,NONE if none
+8. Employment,Current employer,TODO,
+8. Employment,Current title,TODO,
+8. Employment,Current job start date,TODO,Must match your resume
+8. Employment,"Employment history (companies, titles, dates)",Copied exactly from the base resume,The agent never changes titles or dates
+8. Employment,Supervisor name / phone for each job,TODO,or Available on request
+8. Employment,May we contact your current employer?,TODO,
+8. Employment,Reason for leaving current job (short),TODO,
+8. Employment,Have you ever been terminated or asked to resign?,TODO,
+8. Employment,Have you previously worked for this company?,No,The agent says Yes only for your past employers
+8. Employment,Do you have relatives or friends working at this company?,No,
+8. Employment,Were you referred by an employee? (name),NONE,
+8. Employment,Are you bound by a non-compete or non-solicit agreement?,TODO,
+8. Employment,Have you worked for a government agency or regulator in the last 2 years?,TODO,
+8. Employment,"References (name, title, email, phone)",TODO,or Available on request
+9. Legal,Are you at least 18 years old?,TODO,
+9. Legal,Consent to background check,TODO,
+9. Legal,Consent to drug screening,TODO,
+9. Legal,Have you been convicted of a crime? (where lawful to ask),TODO,Answer truthfully; the agent stops and asks if unsure
+9. Legal,Can you perform the essential job functions with or without reasonable accommodation?,TODO,
+9. Legal,Certify that the information in this application is accurate,Yes,Ticked only for jobs you approved
+9. Legal,Acknowledge the candidate privacy notice,Yes,Ticked only for jobs you approved
+10. Voluntary self-ID,Gender,TODO,or Decline to self-identify
+10. Voluntary self-ID,Hispanic or Latino?,TODO,Yes / No / Decline
+10. Voluntary self-ID,Race / ethnicity,TODO,or Decline to self-identify
+10. Voluntary self-ID,Veteran status,TODO,or Decline
+10. Voluntary self-ID,Disability status (Form CC-305),TODO,No / Yes / I do not want to answer
+10. Voluntary self-ID,Sexual orientation (some forms),TODO,or Decline
+10. Voluntary self-ID,Transgender (some forms),TODO,or Decline
+11. Source & consent,How did you hear about this job?,Company website,The agent uses the actual portal when a dropdown has it
+11. Source & consent,Consent to receive SMS / text updates,TODO,Yes / No
+11. Source & consent,Sign up for future job alerts / talent community,TODO,Yes / No
+12. Free text,Why are you interested in this company / role?,Agent writes per job,From your resume and the job description only
+12. Free text,Describe a relevant project,Agent picks from resume projects,
+12. Free text,Your greatest strength (short),TODO,One line in your own words
+12. Free text,Career goal in the next 3-5 years (short),TODO,One line
+12. Free text,Anything else you want us to know?,NONE,
+12. Free text,Cover letter,Only if required,The agent writes a short truthful one

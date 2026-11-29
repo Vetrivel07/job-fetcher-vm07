@@ -1,0 +1,7 @@
+# personal files - never commit
+*.pdf
+*.aux
+*.log
+*.out
+filled/
+.env
