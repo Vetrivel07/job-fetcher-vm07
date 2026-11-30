@@ -117,5 +117,5 @@ Section,Question (as forms usually ask it),Your answer,Notes / allowed options
 12. Free text,Describe a relevant project,Agent picks from resume projects,
 12. Free text,Your greatest strength (short),TODO,One line in your own words
 12. Free text,Career goal in the next 3-5 years (short),TODO,One line
-12. Free text,Anything else you want us to know?,NONE,
+12. Free text,Anything else you want us to know? / Additional information,Agent writes a short note per job,60-100 words tailored per role; write NONE to leave blank
 12. Free text,Cover letter,Only if required,The agent writes a short truthful one

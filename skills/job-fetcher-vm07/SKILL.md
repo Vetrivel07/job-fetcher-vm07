@@ -84,6 +84,9 @@ Skip ZipRecruiter, SimplyHired, Hiring Cafe, Hired.com. Apify cap ~150 results p
 ## TAILOR
 Follow **job-fetcher-vm07-tailor-resume**. Keep jobs with final ATS >= 75% and a 1-page PDF.
 
+## FORM PREVIEW (every kept job, before APPROVAL)
+Open the company's apply form in Chrome (or its public application JSON/API, e.g. Ashby/Greenhouse/Lever) and list EVERY field: required and optional, standard and custom, including free-text boxes such as "Additional information", "Anything else", cover letter, "Why us", links, and each dropdown with its options. Draft an answer for every field from the Answers sheet, the resume and the job description (apply-form rules). Mark fields you cannot answer truthfully as `NEEDS YOU: <question>`. Write the full list, one line per field as `Question -> Answer`, to Jobs column O. Never submit here.
+
 ## APPROVAL (one message)
 Numbered list: score | role | company | location | posted | sponsorship note | ATS before->after | salary ask + source | resume file | concerns (years asked, travel). Ask "Apply to all N? Reply yes, or remove numbers." Notify. Nothing is submitted before the user's yes; the yes covers only the listed jobs this session.
 
@@ -91,8 +94,8 @@ Numbered list: score | role | company | location | posted | sponsorship note | A
 Follow **job-fetcher-vm07-apply-form** per job; one chat line per job. Notify for each "needs you" stop.
 
 ## TRACKER (the only record)
-- **Applied** (A-W), one row per confirmed submission only: Applied at | Company | Role | Req / Job ID | Posted date | Found on | Apply URL | Location | Work mode | Salary (posted) | Sponsorship evidence | Fit score (1-5) | ATS match before -> after | ATS keywords added | Gaps | Resume file | Resume Drive link | Local resume path | Job description | Key answers given | Confirmation | Status | Notes.
-- **Jobs** (A-N): Screened at | Company | Role | Req / Job ID | Posted date | Found on | Apply URL | Location | Salary (posted) | Sponsorship evidence | Fit score | Decision | Reason / gaps | Resume file. Decision = Skipped / Shortlisted / Not approved / Applied / Needs you. Append after SCREEN; update Decision (L), Reason (M), Resume file (N) in place using the row numbers returned by the append.
+- **Applied** (A-W), one row per confirmed submission only: Applied at | Company | Role | Req / Job ID | Posted date | Found on | Apply URL | Location | Work mode | Salary (posted) | Sponsorship evidence | Fit score (1-5) | ATS match before -> after | ATS keywords added | Gaps | Resume file | Resume Drive link | Local resume path | Job description | All form answers given | Confirmation | Status | Notes.
+- **Jobs** (A-O): Screened at | Company | Role | Req / Job ID | Posted date | Found on | Apply URL | Location | Salary (posted) | Sponsorship evidence | Fit score | Decision | Reason / gaps | Resume file | Form fields & draft answers. Decision = Skipped / Shortlisted / Not approved / Applied / Needs you. Append after SCREEN; update Decision (L), Reason (M), Resume file (N) and Form answers (O, from FORM PREVIEW) in place using the row numbers returned by the append.
 - **Runs** (A-N): Chat | Started | Ended | Command | Sources searched | Screened | Shortlisted | Approved | Applied | Needs you | Status | Notes / next step | Model (the model ID you run as) | Errors (tool failures this session). Status = ON - ready / ON - blocked / Running / Waiting on you / Partial / Done / OFF.
 
 ## NOTIFY (PushNotification; one line, <= 90 characters)

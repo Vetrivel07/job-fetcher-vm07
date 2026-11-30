@@ -13,6 +13,8 @@ Precondition: the job is in the shortlist the user approved ("yes") in this chat
 3. Answers bank: `Answers!A:D` of Sheet `{{ANSWERS_SHEET_ID}}`, loaded once per session. Match each form question to the row whose Question means the same thing (wording varies between sites); use column C. Column D lists allowed options and rules.
 
 ## Filling rules
+- Fill EVERY field on every page of the form, required and optional, including custom questions and free-text boxes ("Additional information", "Anything else", "Why us"). Start from the job's draft answers in Jobs column O; answer any new live-form fields with the same rules and add them. Leave an optional field blank only if the Answers sheet says NONE for it.
+- "Additional information" / "Anything else": 60-100 words tailored to this role from resume facts; never mention salary or visa unless asked.
 - Personal, links, education, employment: exact Answers values and the base resume; employment history identical to the resume.
 - Resume: `mcp__claude-in-chrome__file_upload` with `{{LOCAL_RESUME_DIR}}\<file>.pdf` (find the file input with `find`; never click the upload button). If refused, upload the identical workspace copy; if still refused, ask the user to attach it, then continue.
 - If the site parses the resume and pre-fills fields, check and correct every one.
@@ -39,5 +41,5 @@ Precondition: the job is in the shortlist the user approved ("yes") in this chat
 
 ## Record (only after confirmed submission)
 `mcp__Google_Sheets__append_values` to `Applied!A1` of `{{TRACKER_ID}}`, 23 columns A-W:
-Applied at (MM/DD/YYYY hh:mm AM/PM) | Company | Role | Req / Job ID | Posted date | Found on | Apply URL | Location | Work mode | Salary (posted) | Sponsorship evidence | Fit score | ATS before -> after | ATS keywords added | Gaps | Resume file | Resume Drive link | Local resume path | Job description (full text, max 45,000 chars; mark "(summary)" if not verbatim) | Key answers given | Confirmation | Status = "Applied" | Notes.
+Applied at (MM/DD/YYYY hh:mm AM/PM) | Company | Role | Req / Job ID | Posted date | Found on | Apply URL | Location | Work mode | Salary (posted) | Sponsorship evidence | Fit score | ATS before -> after | ATS keywords added | Gaps | Resume file | Resume Drive link | Local resume path | Job description (full text, max 45,000 chars; mark "(summary)" if not verbatim) | All form answers given (every field, one line each: Question -> Answer) | Confirmation | Status = "Applied" | Notes.
 Read the row back. Set this job's Jobs-tab Decision to Applied, update the checkpoint, notify (`vm07: applied <Company>, <Role> ✅`), post one chat line.

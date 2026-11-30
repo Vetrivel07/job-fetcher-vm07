@@ -23,8 +23,9 @@ vmend    ->  power off
 - **Search** (in priority order): company career sites / ATS (Greenhouse, Lever, Ashby, Workday…), Google Jobs, LinkedIn (discovery only, never Easy Apply), Indeed, Wellfound, Welcome to the Jungle, Glassdoor, Built In, YC Work at a Startup, Handshake, Dice, Levels.fyi, ai-jobs.net, HN "Who is Hiring?", USAJobs. Always applies on the company's own site.
 - **Screen:** open and recent (14 days, 28 if few results), real employer, sponsorship language (when you need sponsorship), seniority, posted pay, fit score ≥ 4.0.
 - **Tailor:** edits only Summary, Experience wording/order, Projects and Skills of your base LaTeX resume; builds with pdflatex; must be exactly one page and ≥ 75% keyword match.
-- **Apply:** uses your Answers sheet (~120 common application questions), market-researched salary ask (never below your floor), short expert-style free-text answers, and stops for anything it can't answer truthfully.
-- **Track:** one Google Sheet with three tabs — `Applied` (every submission, full details), `Jobs` (every screened job and its decision), `Runs` (every session, model, errors).
+- **Form preview:** before you approve, opens each shortlisted job's application form, lists every field (including optional boxes like "Additional information") and drafts an answer for each, saved in the Jobs tab so you can review exactly what will be submitted.
+- **Apply:** fills every field using your Answers sheet (~120 common application questions), market-researched salary ask (never below your floor), short expert-style free-text answers, and stops for anything it can't answer truthfully.
+- **Track:** one Google Sheet with three tabs — `Applied` (every submission, full details), `Jobs` (every screened job, its decision, and the drafted form answers), `Runs` (every session, model, errors).
 
 ## Commands
 
