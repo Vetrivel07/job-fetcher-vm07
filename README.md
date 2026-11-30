@@ -84,7 +84,8 @@ job-fetcher-vm07/
 └── templates/
     ├── answers_template.csv              ~120 application questions
     ├── tracker_*_headers.csv             Applied / Jobs / Runs columns
-    └── base_resume_template.tex          one-page LaTeX resume template
+    ├── base_resume_template.tex          one-page LaTeX resume template
+    └── apps_script_jobs_to_applied.gs    copies manual applications to the Applied tab
 ```
 
 ## Placeholders (filled by Claude during setup)
@@ -97,6 +98,7 @@ job-fetcher-vm07/
 - **Chat names:** vmstart prints `Chat: job_hunt_MMDDYYYY_am|pm` — start chats inside a "Job Hunt" project and rename them with that line (Claude can't rename chats itself).
 - **Token use:** reads only the sheet ranges it needs, prefers page text over screenshots, batches sheet writes, keeps no log files.
 - **Sign-in walls** (Workday, Oracle, iCIMS): the agent fills what it can, marks the job *Needs you*, notifies you, and moves on.
+- **Applied it yourself?** Set the job's Decision to `Applied` in the Jobs tab. With `templates/apps_script_jobs_to_applied.gs` installed (Extensions → Apps Script), the row is copied to the Applied tab instantly; otherwise the next `vmstart` syncs it.
 
 ## Limitations
 

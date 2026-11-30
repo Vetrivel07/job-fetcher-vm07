@@ -50,7 +50,8 @@ Session name = `job_hunt_<MMDDYYYY>_<am|pm>` ({{TIMEZONE}}; before 12:00 PM = am
 1. Computer: `device_list_dir` `{{LOCAL_RESUME_DIR}}`; if not connected, `device_request_folder_access` once for its parent folder.
 2. Chrome: load the `chrome-browser` skill if listed, the Chrome tools, `tabs_context_mcp`; work in a new tab.
 3. Read `Answers!A:D`; list TODO/None answers that block forms (LinkedIn URL, street address, notice period).
-4. Tracker: confirm the three tab headers; read `Applied!B:G` and `Jobs!B:D,G` for dedupe.
+4. Tracker: confirm the three tab headers; read `Applied!B:G`, `Applied!W` and `Jobs!B:D,G,L` for dedupe.
+   **Manual-apply sync:** any Jobs row with Decision `Applied` that is missing from Applied (same company+role or URL) -> append it to Applied in one batch (Applied at = now, Confirmation `Applied manually`, Status `Applied`, Notes `Applied by you (copied from Jobs row N)`). For Applied rows whose Notes start with `Applied by you`, fill blank Resume Drive link (Q) and Local resume path (R) from the resume file name. Report the count in the vmstart reply.
 5. Apify optional: `fetch-actor-details` for the actors below; continue without it if unavailable.
 6. Append the Runs row (Status `ON - ready` / `ON - blocked`); create the checkpoint.
 
