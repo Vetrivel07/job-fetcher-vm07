@@ -20,7 +20,7 @@ vmapply  ->  search 15 job sites -> screen (sponsorship, seniority, pay, fit)
 vmend    ->  power off
 ```
 
-- **Search** (in priority order): company career sites / ATS (Greenhouse, Lever, Ashby, Workday…), Google Jobs, LinkedIn (discovery only, never Easy Apply), Indeed, Wellfound, Welcome to the Jungle, Glassdoor, Built In, YC Work at a Startup, Handshake, Dice, Levels.fyi, ai-jobs.net, HN "Who is Hiring?", USAJobs. Always applies on the company's own site.
+- **Search** (in priority order): company career sites / ATS (Greenhouse, Lever, Ashby, Workday…), Google Jobs, LinkedIn (discovery only, never Easy Apply), Indeed, Wellfound, Welcome to the Jungle, Glassdoor, Built In, YC Work at a Startup, Handshake, Dice, Levels.fyi, ai-jobs.net, HN "Who is Hiring?", USAJobs, then remote-only boards searched with sponsorship keywords: Outer Join, Remotive, Himalayas, Remote OK, We Work Remotely, DataJobs. Always applies on the company's own site.
 - **Screen:** open and recent (14 days, 28 if few results), real employer, sponsorship language (when you need sponsorship), seniority, posted pay, fit score ≥ 4.0.
 - **Tailor:** edits only Summary, Experience wording/order, Projects and Skills of your base LaTeX resume; builds with pdflatex; must be exactly one page and ≥ 75% keyword match.
 - **Form preview:** before you approve, opens each shortlisted job's application form, lists every field (including optional boxes like "Additional information") and drafts an answer for each, saved in the Jobs tab so you can review exactly what will be submitted.
