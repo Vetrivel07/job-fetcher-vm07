@@ -73,12 +73,12 @@ Portals in THIS priority (find anywhere; ALWAYS apply on the company's own site)
 14. Hacker News "Who is Hiring?" (current month)
 15. USAJobs / GovernmentJobs (most need citizenship; screen strictly)
 Remote-only boards (16-21): remote-first companies sponsor less often, so if the user needs sponsorship search them with sponsorship words (e.g. "data engineer" + "visa sponsorship" / "H-1B" / "sponsor"), keep only US-eligible roles (US-only or US time zones), and rank a posting that explicitly offers sponsorship above one that is silent:
-16. Outer Join (outerjoin.us) — data-only remote jobs
-17. Remotive (remotive.com/remote-jobs/data) — curated; use the US-only toggle
-18. Himalayas (himalayas.app/jobs) — large, reviewed listings; no visa filter, so check each post
-19. Remote OK (remoteok.com/remote-data-jobs)
-20. We Work Remotely (weworkremotely.com) — programming / devops-sysadmin categories
-21. DataJobs (datajobs.com) — data-only, lower priority
+16. Outer Join (outerjoin.us) — data-only remote jobs; strong US companies
+17. Remotive (remotive.com/remote-jobs/data) — curated, very large; use the US-only toggle (many listings are non-US)
+18. Himalayas (himalayas.app/jobs/data-engineer) — filter to United States; no visa filter, so check each post
+19. Remote OK — page needs JavaScript: read the JSON feed remoteok.com/api (or open in Chrome) and filter data/engineer tags
+20. We Work Remotely (weworkremotely.com/remote-jobs/search?term=data+engineer) — keep USA / North America / Anywhere roles
+21. DataJobs (datajobs.com) — data-only, no posted dates shown; lowest priority
 Skip ZipRecruiter, SimplyHired, Hiring Cafe, Hired.com, contractor marketplaces (Turing, Crossover, Arc.dev freelance), NoDesk, JS Remotely. Apify cap ~150 results per session. Stop at 2x the target (default 5).
 
 ## SCREEN (on the company's own posting)
