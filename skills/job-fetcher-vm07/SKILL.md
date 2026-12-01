@@ -22,7 +22,7 @@ Session name = `job_hunt_<MMDDYYYY>_<am|pm>` ({{TIMEZONE}}; before 12:00 PM = am
 
 ## Search profile
 - Target roles: {{TARGET_ROLES}}. Seniority: {{SENIORITY}}.
-- Locations (in order): {{PREFERRED_LOCATIONS}}. US only.
+- Locations (in order): {{PREFERRED_LOCATIONS}}. **US jobs only:** keep a job only if its location is a US city/state or "Remote (US / USA / United States)". Drop anything outside the US, region-only roles (EMEA, LATAM, APAC, Canada, "North America" without the US named) and "Anywhere in the world" roles that don't name the US.
 - Needs visa sponsorship: {{NEEDS_SPONSORSHIP}}.
 - Skip postings whose posted pay range tops out below ${{MIN_POSTED_TOP}}. Salary ask never below ${{SALARY_FLOOR}}.
 
@@ -72,12 +72,12 @@ Portals in THIS priority (find anywhere; ALWAYS apply on the company's own site)
 13. ai-jobs.net
 14. Hacker News "Who is Hiring?" (current month)
 15. USAJobs / GovernmentJobs (most need citizenship; screen strictly)
-Remote-only boards (16-21): remote-first companies sponsor less often, so if the user needs sponsorship search them with sponsorship words (e.g. "data engineer" + "visa sponsorship" / "H-1B" / "sponsor"), keep only US-eligible roles (US-only or US time zones), and rank a posting that explicitly offers sponsorship above one that is silent:
+Remote-only boards (16-21): remote-first companies sponsor less often, so if the user needs sponsorship search them with sponsorship words (e.g. "data engineer" + "visa sponsorship" / "H-1B" / "sponsor"), keep only US-located or remote-US roles, and rank a posting that explicitly offers sponsorship above one that is silent:
 16. Outer Join (outerjoin.us) — data-only remote jobs; strong US companies
 17. Remotive (remotive.com/remote-jobs/data) — curated, very large; use the US-only toggle (many listings are non-US)
 18. Himalayas (himalayas.app/jobs/data-engineer) — filter to United States; no visa filter, so check each post
 19. Remote OK — page needs JavaScript: read the JSON feed remoteok.com/api (or open in Chrome) and filter data/engineer tags
-20. We Work Remotely (weworkremotely.com/remote-jobs/search?term=data+engineer) — keep USA / North America / Anywhere roles
+20. We Work Remotely (weworkremotely.com/remote-jobs/search?term=data+engineer) — keep only USA roles
 21. DataJobs (datajobs.com) — data-only, no posted dates shown; lowest priority
 Skip ZipRecruiter, SimplyHired, Hiring Cafe, Hired.com, contractor marketplaces (Turing, Crossover, Arc.dev freelance), NoDesk, JS Remotely. Apify cap ~150 results per session. Stop at 2x the target (default 5).
 
